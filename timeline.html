@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadmap & Project Plan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #0a0a0a;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    .timeline-line {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, transparent, #a3e635, #a3e635, transparent);
+      transform: translateX(-50%);
+    }
+
+    .timeline-node {
+      position: absolute;
+      left: 50%;
+      width: 16px;
+      height: 16px;
+      background-color: #a3e635;
+      border-radius: 50%;
+      transform: translateX(-50%);
+      box-shadow: 0 0 0 4px rgba(163, 230, 53, 0.2);
+      z-index: 10;
+    }
+
+    .timeline-node.large {
+      width: 48px;
+      height: 48px;
+      box-shadow: 0 0 0 8px rgba(163, 230, 53, 0.15);
+    }
+
+    .timeline-node svg {
+      width: 24px;
+      height: 24px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      fill: #0a0a0a;
+    }
+
+    .content-box {
+      background-color: #1a1a1a;
+      border-radius: 8px;
+      padding: 2rem;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(163, 230, 53, 0.1);
+    }
+
+    .content-box:hover {
+      background-color: #222;
+      border-color: rgba(163, 230, 53, 0.3);
+      transform: translateY(-4px);
+    }
+
+    .timeline-item {
+      opacity: 0;
+      animation: fadeInUp 0.6s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .timeline-item:nth-child(1) { animation-delay: 0.1s; }
+    .timeline-item:nth-child(2) { animation-delay: 0.2s; }
+    .timeline-item:nth-child(3) { animation-delay: 0.3s; }
+    .timeline-item:nth-child(4) { animation-delay: 0.4s; }
+  </style>
+</head>
+<body class="min-h-screen text-white">
+  
+
+  <section class="py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+      
+   
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-20">
+        Our <span class="text-[#a3e635]">Roadmap</span> & Project <span class="text-[#a3e635]">Plan</span>
+      </h2>
+
+       
+      <div class="relative max-w-5xl mx-auto" style="min-height: 800px;">
+        
+        
+        <div class="timeline-line"></div>
+
+         
+        <div class="timeline-item relative mb-32">
+         
+          <div class="timeline-node large" style="top: 0;">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+            </svg>
+          </div>
+          
+         
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="content-box">
+              <h3 class="text-xl font-semibold text-white">Creation of the idea of XTRA project</h3>
+            </div>
+            <div class="text-left md:pl-12">
+              <span class="text-gray-400 text-sm">May 2023</span>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="timeline-item relative mb-32" style="margin-top: -80px;">
+          
+          <div class="timeline-node" style="top: 180px;"></div>
+        
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="text-right md:pr-12 order-2 md:order-1">
+              <span class="text-gray-400 text-sm">Jul 2023</span>
+            </div>
+            <div class="content-box order-1 md:order-2">
+              <h3 class="text-xl font-semibold text-white">The prototype of XTRA finished</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item relative mb-32" style="margin-top: -80px;">
+           
+          <div class="timeline-node" style="top: 360px;"></div>
+          
+           
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="content-box">
+              <h3 class="text-xl font-semibold text-white">Start of ICO</h3>
+            </div>
+            <div class="text-left md:pl-12">
+              <span class="text-gray-400 text-sm">Q3 2023</span>
+            </div>
+          </div>
+        </div>
+
+         
+        <div class="timeline-item relative" style="margin-top: -80px;">
+          
+          <div class="timeline-node" style="top: 540px;"></div>
+          
+         
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="text-right md:pr-12 order-2 md:order-1">
+              <span class="text-gray-400 text-sm">Q4 2023</span>
+            </div>
+            <div class="content-box order-1 md:order-2">
+              <h3 class="text-xl font-semibold text-white">Launch of XTRA platform</h3>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
