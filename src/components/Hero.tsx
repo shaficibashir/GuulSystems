@@ -13,7 +13,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-black">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-black pt-24 md:pt-0">
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-[#c0ff6b]/5 via-transparent to-[#c0ff6b]/5"></div>
 
@@ -67,21 +67,7 @@ const Hero = () => {
           </a>
         </div>
 
-        <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-          {[
-            { number: '50+', label: 'Projects Delivered' },
-            { number: '20+', label: 'Organizations Served' },
-            { number: '100%', label: 'Focus on User Experience' },
-          ].map((stat, index) => (
-            <div
-              key={index}
-              className="p-6 glass-morphism rounded-2xl hover:border-[#c0ff6b]/50 transition-all duration-300 hover:scale-110 neon-border group"
-            >
-              <div className="text-4xl font-bold text-[#c0ff6b] mb-2 text-glow group-hover:scale-110 transition-transform">{stat.number}</div>
-              <div className="text-[#d5d5d5]">{stat.label}</div>
-            </div>
-          ))}
-        </div>
+
       </div>
 
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">

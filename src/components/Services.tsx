@@ -1,43 +1,40 @@
-import { Boxes, Smartphone, Workflow, Headphones } from 'lucide-react';
+import { Smartphone, Headphones, Radio, Brain } from 'lucide-react';
 import AnimatedSection from './AnimatedSection';
 import Card3D from './Card3D';
 
 const Services = () => {
   const services = [
     {
-      icon: Boxes,
-      title: 'Custom Digital Systems',
-      description: 'End-to-end development of tailored platforms for schools, hospitals, businesses, NGOs, and government.',
-      examples: 'ERP modules, e-services, case management, billing, e-commerce',
-      image: 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=600',
-    },
-    {
       icon: Smartphone,
-      title: 'Web & Mobile Applications',
-      description: 'Clean, intuitive, performant apps for the web and mobile, built with accessibility in mind.',
-      examples: 'React web apps, PWAs, React Native mobile apps, dashboards',
+      title: 'Build Websites & Mobile Apps',
+      description:
+        'We design and develop modern, responsive web and mobile applications that are fast, secure, and easy to use. Our team ships pixel-perfect interfaces with robust backends, optimized for real-world performance and accessibility.',
+      examples: 'Marketing sites, dashboards, admin portals, e‑commerce, PWAs, React Native apps',
       image: 'https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=600',
     },
     {
-      icon: Workflow,
-      title: 'Automation & Integrations',
-      description: 'Connect systems and automate repetitive work with reliable APIs and workflows.',
-      examples: 'Payments, messaging, document e-sign, workflow automation',
-      image: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=600',
-    },
-    {
       icon: Headphones,
-      title: 'Consulting, Security & Support',
-      description: 'Strategy, audits, and ongoing support—delivered with clear documentation and training.',
-      examples: 'Digital transformation, migrations, RBAC, 2FA, SLAs, training',
+      title: 'ICT Consulting & Support',
+      description:
+        'We provide practical technology guidance and hands-on support so your systems stay reliable and aligned with business goals. From audits to migration planning, we deliver clear action plans and ongoing assistance.',
+      examples: 'IT audits, infrastructure reviews, security hardening, cloud migrations, SLAs, helpdesk',
       image: 'https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=600',
     },
     {
-      icon: Boxes,
-      title: 'IoT & Smart Monitoring',
-      description: 'From sensors to dashboards, we turn real-world signals into actionable insights.',
-      examples: 'MQTT gateways, telemetry storage, alerting, field dashboards',
+      icon: Radio,
+      title: 'IoT (Internet of Things) Solutions',
+      description:
+        'We connect devices, sensors, and gateways to capture real‑time data and act on it. Our IoT stacks are built for reliability from the field to the cloud, with monitoring, alerting, and visual dashboards.',
+      examples: 'Sensor networks, MQTT pipelines, telemetry storage, alerts, field & ops dashboards',
       image: 'https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg?auto=compress&cs=tinysrgb&w=600',
+    },
+    {
+      icon: Brain,
+      title: 'AI & Automation Systems',
+      description:
+        'We streamline workflows using AI models and automation—reducing manual work and unlocking insights. We integrate with your existing tools and build custom pipelines that are safe, auditable, and maintainable.',
+      examples: 'Document processing, chat assistants, predictive analytics, workflow automation, RPA',
+      image: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=600',
     },
   ];
 

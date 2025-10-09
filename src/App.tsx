@@ -3,7 +3,6 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Services from './components/Services';
 import WhyChooseUs from './components/WhyChooseUs';
-import Portfolio from './components/Portfolio';
 import Process from './components/Process';
 import Industries from './components/Industries';
 import Testimonials from './components/Testimonials';
@@ -31,7 +30,6 @@ function App() {
       {/* Services group */}
       <Services />
       <Process />
-      <Portfolio />
 
       {/* About group */}
       <About />

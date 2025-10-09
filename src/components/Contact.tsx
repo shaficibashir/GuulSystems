@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Globe } from 'lucide-react';
+import { MapPin, Phone, Mail } from 'lucide-react';
 import { useState } from 'react';
 
 const Contact = () => {
@@ -47,11 +47,6 @@ const Contact = () => {
       icon: Mail,
       title: 'Email',
       content: 'info@guulsystems.com',
-    },
-    {
-      icon: Globe,
-      title: 'Website',
-      content: 'www.guulsystems.com',
     },
   ];
 

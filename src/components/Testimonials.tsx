@@ -5,17 +5,14 @@ const Testimonials = () => {
   const quotes = [
     {
       name: 'Amina H.',
-      role: 'Operations Director, City Clinic',
       text: 'Guul Systems delivered exactly what we needed—patient flows are smoother and staff love the new system.'
     },
     {
       name: 'Mohamed A.',
-      role: 'Principal, Horizon Academy',
       text: 'Our teachers and parents finally have a central platform. The rollout was fast and well-managed.'
     },
     {
       name: 'Layla S.',
-      role: 'CEO, RetailHub',
       text: 'Inventory mistakes dropped dramatically. The dashboards give us clarity every day.'
     },
   ];
@@ -39,7 +36,6 @@ const Testimonials = () => {
                 <Quote className="text-[#c0ff6b] mb-4" />
                 <p className="text-[#d5d5d5] mb-6 leading-relaxed">“{q.text}”</p>
                 <div className="text-white font-semibold">{q.name}</div>
-                <div className="text-[#a0a0a0] text-sm">{q.role}</div>
               </div>
             </AnimatedSection>
           ))}

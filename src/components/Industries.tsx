@@ -7,8 +7,8 @@ const Industries = () => {
     { title: 'Education', description: 'LMS, attendance, grading, parent portals, and campus management.' },
     { title: 'Retail & eCommerce', description: 'Point of sale, inventory, delivery tracking, and online storefronts.' },
     { title: 'Finance & Fintech', description: 'KYC, secure onboarding, transaction dashboards, and reporting.' },
-    { title: 'Logistics', description: 'Fleet tracking, route optimization, and proof-of-delivery systems.' },
-    { title: 'Agriculture', description: 'IoT sensing, yield tracking, and supply-chain visibility.' },
+    { title: 'Custom Systems', description: 'We can build any custom system tailored to your workflow.' },
+    { title: 'Restaurants', description: 'Online ordering, reservations, kitchen display, delivery, and POS.' },
     { title: 'NGOs & Nonprofits', description: 'Program tracking, case management, and impact reporting.' },
   ];
 

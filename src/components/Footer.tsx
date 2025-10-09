@@ -8,7 +8,6 @@ const Footer = () => {
       { label: 'About Us', href: '#about' },
       { label: 'Our Process', href: '#process' },
       { label: 'Industries', href: '#industries' },
-      { label: 'Portfolio', href: '#portfolio' },
       { label: 'Contact', href: '#contact' },
     ],
     services: [
@@ -90,7 +89,6 @@ const Footer = () => {
               <li>Mogadishu, Somalia</li>
               <li>+252 XX XXX XXXX</li>
               <li>info@guulsystems.com</li>
-              <li>www.guulsystems.com</li>
             </ul>
           </div>
         </div>

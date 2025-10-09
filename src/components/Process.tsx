@@ -2,12 +2,42 @@ import AnimatedSection from './AnimatedSection';
 
 const Process = () => {
   const steps = [
-    { label: 'Discovery', title: 'Discovery & Consultation', description: 'We listen to your goals, challenges, and constraints to define what success looks like.' },
-    { label: 'Design', title: 'Planning & UX Design', description: 'We map user journeys, wireframes, and system architecture for clarity and feasibility.' },
-    { label: 'Build', title: 'Agile Implementation', description: 'We deliver in sprints with frequent demos so you can see progress and give feedback.' },
-    { label: 'Test', title: 'Testing & Hardening', description: 'Automated and manual testing across devices, security reviews, and performance tuning.' },
-    { label: 'Launch', title: 'Deployment & Training', description: 'We handle release, documentation, and upskilling your team to operate confidently.' },
-    { label: 'Evolve', title: 'Support & Iteration', description: 'Post-launch support, analytics-driven improvements, and new feature rollouts.' },
+    {
+      label: '1. Discover & Strategize',
+      title: 'Discover & Strategize',
+      description: 'We understand your goals, challenges, and tech needs to define success.',
+      examples: 'IT audits, system requirements, IoT feasibility studies, AI opportunity assessment',
+    },
+    {
+      label: '2. Plan & Design',
+      title: 'Plan & Design',
+      description: 'We create clear blueprints, wireframes, and workflows tailored to your solution.',
+      examples: 'UX/UI design for apps, IoT dashboards, automation workflows',
+    },
+    {
+      label: '3. Build & Implement',
+      title: 'Build & Implement',
+      description: 'We develop your solution iteratively, with regular demos for feedback.',
+      examples: 'Web/mobile apps, IoT systems, AI tools, automated processes',
+    },
+    {
+      label: '4. Test & Secure',
+      title: 'Test & Secure',
+      description: 'We ensure functionality, performance, and security across all devices and systems.',
+      examples: 'QA testing, load/performance checks, security audits',
+    },
+    {
+      label: '5. Launch & Train',
+      title: 'Launch & Train',
+      description: 'We deploy your solution and empower your team to use it effectively.',
+      examples: 'App release, IoT system setup, automation handover, staff training',
+    },
+    {
+      label: '6. Evolve & Optimize',
+      title: 'Evolve & Optimize',
+      description: 'We provide ongoing support, monitor performance, and roll out improvements.',
+      examples: 'Feature updates, AI model tuning, workflow optimization, analytics-driven enhancements',
+    },
   ];
 
   return (
@@ -49,6 +79,9 @@ const Process = () => {
                     <div className="p-6 md:p-8 bg-white/5 border border-[#c0ff6b]/20 rounded-2xl transition-all duration-300 hover:border-[#c0ff6b]/50 hover:translate-y-[-2px]">
                       <h3 className="text-xl md:text-2xl font-semibold text-white mb-2">{step.title}</h3>
                       <p className="text-[#d5d5d5] leading-relaxed">{step.description}</p>
+                      {step.examples && (
+                        <p className="text-[#a0a0a0] mt-3 text-sm"><span className="text-[#c0ff6b] font-medium">Examples:</span> {step.examples}</p>
+                      )}
                     </div>
                   </div>
                 </div>
