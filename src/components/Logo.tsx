@@ -19,7 +19,7 @@ const Logo: React.FC<LogoProps> = ({ variant = 'default', className = '', size =
 
   return (
     <img 
-      src="/src/guul logo-02.png" 
+      src="/guul logo-02.png" 
       alt="Guul Systems Logo" 
       className={logoClasses}
     />
