@@ -1,4 +1,5 @@
 import { Github, Linkedin, Twitter, Facebook } from 'lucide-react';
+import Logo from './Logo';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -33,7 +34,9 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-6 py-16 relative z-10">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <div>
-            <h3 className="text-2xl font-bold text-[#c0ff6b] mb-4">Guul Systems</h3>
+            <div className="mb-4">
+              <Logo variant="white" size="lg" />
+            </div>
             <p className="text-[#d5d5d5] mb-6 leading-relaxed">
               Smart Systems for Everyone. Empowering Somalia through innovative digital solutions.
             </p>

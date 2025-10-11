@@ -1,5 +1,6 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import Logo from './Logo';
 
 interface NavigationProps {
   scrolled: boolean;
@@ -24,9 +25,7 @@ const Navigation = ({ scrolled }: NavigationProps) => {
       <div className="max-w-7xl mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <a href="#home" className="flex items-center space-x-2 group">
-            <div className="text-2xl font-bold text-[#c0ff6b] transition-all duration-300 group-hover:scale-105">
-              Guul Systems
-            </div>
+            <Logo variant="default" size="lg" className="transition-all duration-300 group-hover:scale-105" />
           </a>
 
           <div className="hidden md:flex items-center space-x-8">
