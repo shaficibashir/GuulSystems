@@ -41,12 +41,12 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Phone',
-      content: '+252 XX XXX XXXX',
+      content: '+252 617 885854',
     },
     {
       icon: Mail,
       title: 'Email',
-      content: 'info@guulsystems.com',
+      content: 'shaficib5@gmail.com',
     },
   ];
 

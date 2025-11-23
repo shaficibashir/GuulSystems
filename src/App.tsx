@@ -34,9 +34,9 @@ function App() {
       {/* About group */}
       <About />
       <WhyChooseUs />
-      <Team />
+      {/* <Team /> */}
       <Industries />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <FAQ />
 
       <Contact />

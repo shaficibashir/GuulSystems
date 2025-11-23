@@ -90,8 +90,8 @@ const Footer = () => {
             <h4 className="text-white font-bold mb-4">Contact Info</h4>
             <ul className="space-y-3 text-[#d5d5d5]">
               <li>Mogadishu, Somalia</li>
-              <li>+252 XX XXX XXXX</li>
-              <li>info@guulsystems.com</li>
+              <li>+252 617 885854</li>
+              <li>shaficib5@gmail.com</li>
             </ul>
           </div>
         </div>
